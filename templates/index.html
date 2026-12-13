@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="{{url_for('static',filename = 'style.css')}}">
+</head>
+    
+<body>
+
+    <div class="container">
+
+        <h1>Password Generator</h1>
+        <p>Hello user! Let's create a random password</p>
+
+        <div class="password">
+            <input type="text" id="result" placeholder="Your password" readonly>
+            <button id="copy">Copy</button>
+        </div>
+
+        <div class="length">
+            <label>Password Length: <span id="value">8</span></label>
+            <input type="range" id="length" min="4" max="128" value="12">
+        </div>
+
+        <h3>Choose Characters</h3>
+
+        <label>
+            <input type="checkbox" id="lowercase" checked>
+            Lowercase (a-z)
+        </label>
+
+        <label>
+            <input type="checkbox" id="uppercase" checked>
+            Uppercase (A-Z)
+        </label>
+
+        <label>
+            <input type="checkbox" id="numbers" checked>
+            Numbers (0-9)
+        </label>
+
+        <label>
+            <input type="checkbox" id="symbols" checked>
+            Symbols (!@#$)
+        </label>
+
+        <button id="generate">Generate Password</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
