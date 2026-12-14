@@ -1,5 +1,10 @@
-<<<<<<< HEAD
 # 🔐 Password Generator
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 A simple and user-friendly Random Password Generator built using **Python, Flask, HTML, CSS, and JavaScript**.
 
@@ -27,18 +32,21 @@ This project allows users to generate random passwords by selecting different ch
 ## 📁 Project Structure
 
 ```text
-Password_Generator/
+Strong_password_generator/
 │
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── .gitignore
 │
 ├── templates/
 │   └── index.html
 │
 └── static/
-    ├── style.css
-    └── script.js
+    ├── css/
+    │   └── style.css
+    └── js/
+        └── script.js
 ```
 
 ## ⚙️ Installation and Setup
@@ -46,32 +54,42 @@ Password_Generator/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Annu-lab/Strong_password_Generator.git
+git clone https://github.com/Annu-lab/Strong_password_generator.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd Password_Generator
+cd Strong_password_generator
 ```
 
-### 3. Install dependencies
+### 3. Create and activate a virtual environment (recommended)
+
+```bash
+python -m venv venv
+```
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 5. Run the application
 
 ```bash
 python app.py
 ```
 
-### 5. Open in browser
+### 6. Open in browser
 
-Visit:
-
-[http://127.0.0.1:5000](http://127.0.0.1:5000)
+Visit: http://127.0.0.1:5000
 
 ## 🚀 How to Use
 
@@ -94,7 +112,3 @@ B.Tech Computer Science and Engineering Student
 ---
 
 ⭐ If you find this project useful, consider giving it a star!
-=======
-# Strong_password_generator
-A Random Password Generator built using Python, Flask, HTML, CSS, and JavaScript. Allows users to customize password length and choose lowercase letters, uppercase letters, numbers, and special characters. Includes password generation and copy-to-clipboard functionality.
->>>>>>> 6265c73a4f94384756ee218b2481b0774477a5bb
